@@ -29,7 +29,7 @@ I'm an aerospace engineer specialising in fluid mechanics, combustion and comput
 
 # 🎓 Theses:
 
-### ☄️ [Master's thesis: can adaptive kinetic Monte Carlo follow how a re-entry heat shield breaks down?](https://github.com/VinayParameshwar/akmc-thermal-protection-materials)
+# ☄️ Master's thesis: can adaptive kinetic Monte Carlo follow how a re-entry heat shield breaks down?
 *TUM, Chair of Thermodynamics · EON, LAMMPS*
 
 Evaluated whether adaptive kinetic Monte Carlo with a reactive force field (EON coupled to LAMMPS with ReaxFF) can follow the chemical breakdown of ablative re-entry heat-shield materials. Distinguished the degradation pathways of a phenolic resin from those of an oxygen-functionalised graphene and located the conditions under which the method stalls.
@@ -47,7 +47,7 @@ Designed two MATLAB tools, coupled to Cantera, that size the dilution air holes 
 
 Validated a 3D compressible RANS model of dilution jets in a confined crossflow against the NASA CR-168031 test case, closing the mass balance exactly and matching outlet temperature to the energy balance within 0.4 K. Quantified the numerical uncertainty in jet penetration and peak temperature through a mesh-independence study.
 
-### ✈️ [Induced drag of nonplanar wingtips](https://github.com/VinayParameshwar/nonplanar-wingtip-induced-drag)
+# ✈️ Induced drag of nonplanar wingtips
 *Python, OpenVSP, VSPAERO*
 
 Developed lifting-line and vortex-lattice solvers in Python to compare the induced drag of nonplanar wingtip configurations at fixed lift and root bending moment, and verified both against VSPAERO. RESULT_PLACEHOLDER
