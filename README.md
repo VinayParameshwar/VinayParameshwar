@@ -14,7 +14,7 @@ I'm an aerospace engineer specialising in fluid mechanics, combustion and comput
 
 # 🎓 Theses:
 
-### ☄️ Master's thesis: can adaptive kinetic Monte Carlo follow how a re-entry heat shield breaks down?
+### ☄️ [Master's thesis: can adaptive kinetic Monte Carlo follow how a re-entry heat shield breaks down?](https://github.com/VinayParameshwar/akmc_reaxff_TPS_pyrolysis)
 *TUM, Chair of Thermodynamics · EON, LAMMPS*
 
 Evaluated whether adaptive kinetic Monte Carlo with a reactive force field (EON coupled to LAMMPS with ReaxFF) can follow the chemical breakdown of ablative re-entry heat-shield materials. Distinguished the degradation pathways of a phenolic resin from those of an oxygen-functionalised graphene and located the conditions under which the method stalls.
